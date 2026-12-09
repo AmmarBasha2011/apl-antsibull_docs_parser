@@ -1,20 +1,20 @@
 {
-  "name": "antsibull_docs_parser",
-  "package": "antsibull-docs-parser",
-  "version": "1.0.0",
-  "title": "مكتبة antsibull_docs_parser — مكتبة antsibull_docs_parser للغة APL للغة APL",
-  "description": "مكتبة antsibull_docs_parser للغة APL. كلمات عربية للغة APL تلف حزمة antsibull_docs_parser.",
-  "entry": "antsibull_docs_parser_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "antsibull-docs-parser"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "antsibull_docs_parser"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-antsibull_docs_parser"
+ "name": "antsibull_docs_parser",
+ "package": "antsibull-docs-parser",
+ "version": "1.0.0",
+ "title": "مكتبة antsibull_docs_parser للغة APL",
+ "description": "مكتبة antsibull_docs_parser للغة APL. كلمات عربية للغة APL تلف حزمة antsibull_docs_parser.",
+ "entry": "antsibull_docs_parser_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "antsibull-docs-parser"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "antsibull_docs_parser"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-antsibull_docs_parser"
 }
